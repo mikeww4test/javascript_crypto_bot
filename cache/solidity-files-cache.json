@@ -1,0 +1,46 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\Asus\\Desktop\\switch\\production\\honey\\contracts\\Trader.sol": {
+      "lastModificationDate": 1738494326640,
+      "contentHash": "ef2af6caab91a1e1fc188c43f6603b21",
+      "sourceName": "contracts/Trader.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IERC20",
+        "IFlashLoanRecipient",
+        "ISwapRouter02",
+        "IUniswapV2Router02",
+        "IVault",
+        "Trader"
+      ]
+    }
+  }
+}
